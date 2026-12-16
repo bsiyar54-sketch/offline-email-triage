@@ -1,0 +1,22 @@
+label,text
+access,cannot sign in with my account password
+access,account password login is rejected
+access,password reset needed for employee account
+access,multi factor login code is not arriving
+access,cannot log into account after password change
+access,account locked after login attempts
+access,sign in screen reports incorrect password
+connectivity,wifi connection drops every morning
+connectivity,network wifi is disconnected and internet is down
+connectivity,internet connection fails when joining wireless network
+connectivity,ethernet network adapter cannot connect
+connectivity,wifi cannot connect to the office network
+connectivity,wireless connection drops while browsing internet
+connectivity,network connection times out on wifi
+software,application installation failed with setup error
+software,software update fails during installation
+software,cannot install application because package is missing
+software,application launches then crashes after update
+software,installer reports package setup failure
+software,new application version fails to launch
+software,package installation cannot complete after update

@@ -1,0 +1,10 @@
+label,text
+access,my login was rejected after an account password change
+access,sign in reports incorrect password for the account
+access,the multi factor login code is missing on sign in
+connectivity,a wireless network connection drops on the office wifi
+connectivity,the ethernet network connection is disconnected
+connectivity,wifi cannot connect to the internet when browsing
+software,the software application update fails during package installation
+software,application setup reports a missing package
+software,after an update the application crashes on launch
