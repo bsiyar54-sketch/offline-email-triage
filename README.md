@@ -37,4 +37,3 @@ Only use invented content. **Do not export an actual mailbox or put personal inf
 
 The model has three categories, a small English vocabulary and simple tokenisation. It does not understand intent, detect phishing or protect private data. Its normalised scores are not calibrated probabilities. The training and holdout were hand-written for this demo and use similar vocabulary. Duplicate detection is within one invocation only, not across restarts. The JSON is an offline review artifact, not a message delivery system.
 
-This is an AI-assisted starter. Before sharing it, run the demo yourself, add and explain a new test or feature, and document your actual changes. Do not imply production use or personal authorship of work you did not do. See [LEARNING.md](LEARNING.md) for interview practice.
